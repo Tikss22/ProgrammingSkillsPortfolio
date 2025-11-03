@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomSpace — My Creative Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <header class="header-wrapper">
+    <a href="#" class="logo-brand">RoseRoom 🌸</a>
+    <nav class="nav-bar">
+      <ul>
+        <li><a href="#features">Highlights</a></li>
+        <li><a href="#projects">Creations</a></li>
+        <li><a href="#testimonials">Feedback</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="hero-banner">
+    <div class="hero-info">
+      <h1>Elegant. Minimal. Fully Responsive.</h1>
+      <p>Step into a pastel-inspired interface designed with CSS Grid & Flexbox for a flawless experience on any screen.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See Our Work</a>
+        <a href="#features" class="btn btn-secondary">Why Choose Us?</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1598620617137-3a497d4c4162?auto=format&fit=crop&w=1000&q=80" alt="Cozy Pastel Workspace">
+    </div>
+  </section>
+
+  
+  <section id="features" class="features-area">
+    <h2>What Makes Us Special</h2>
+    <div class="features-cards">
+      <div class="card">
+        <h3>Adaptive Layouts</h3>
+        <p>Designs that naturally adjust across all devices—desktop, tablet, or mobile.</p>
+      </div>
+      <div class="card">
+        <h3>Pastel Serenity</h3>
+        <p>Soft tones and gentle gradients provide a calm, inviting atmosphere.</p>
+      </div>
+      <div class="card">
+        <h3>CSS Grid & Flex Mastery</h3>
+        <p>Organized, clean, and responsive layouts built with modern CSS techniques.</p>
+      </div>
+      <div class="card">
+        <h3>Human-Centered Design</h3>
+        <p>Rounded edges, cozy spacing, and subtle touches for a friendly vibe.</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="portfolio-area">
+    <h2>Latest Creations</h2>
+    <div class="portfolio-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1526483360412-f4dbaf036963?auto=format&fit=crop&w=600&q=80" alt="Boho Interior">
+        <figcaption>Interior Cozy Makeover</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1604335399108-869b70ae4f73?auto=format&fit=crop&w=600&q=80" alt="Pastel Cat Art">
+        <figcaption>Creative Illustrations</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=600&q=80" alt="Minimal Boho Bedroom">
+        <figcaption>Minimalist Boho Room</figcaption>
+      </figure>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=600&q=80" alt="Color Palette Moodboard">
+        <figcaption>Palette Inspiration</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  
+  <section id="testimonials" class="feedback-area">
+    <h2>Client Feedback</h2>
+    <div class="feedback-cards">
+      <div class="feedback-card">
+        <p>"The design is soft, modern, and exactly what we needed for our brand!"</p>
+        <span>- Client A</span>
+      </div>
+      <div class="feedback-card">
+        <p>"Responsive on all devices. Love the pastel aesthetic!"</p>
+        <span>- Client B</span>
+      </div>
+      <div class="feedback-card">
+        <p>"Feels cozy, personal, and thoughtfully designed." </p>
+        <span>- Client C</span>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="contact-area">
+    <h2>Get in Touch</h2>
+    <p>Have a project in mind? We'd love to hear from you!</p>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  
+  <footer class="site-footer">
+    <p>© <span id="year"></span> BloomSpace — Made with 💖</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
